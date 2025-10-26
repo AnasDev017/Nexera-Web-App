@@ -1,0 +1,178 @@
+*{
+    font-family: "Josefin Sans", sans-serif;
+    
+  }
+ 
+    ::selection {
+  background: #17f0ff8b;  /* your theme red */
+  color: #ffffff;       /* white text on selection */
+}
+
+/* for Firefox (it needs its own selector sometimes) */
+::-moz-selection {
+  background: #17f0ff8b;
+  color: #ffffff;
+}
+
+  
+  .parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+  }
+  
+  /* Common scrollbar style for all scrollable divs */
+  .div1,
+  .div2,
+  .div3 {
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: #17f0ff8b #222; /* thumb / track */
+  }
+  
+  .div1::-webkit-scrollbar,
+  .div2::-webkit-scrollbar,
+  .div3::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .div1::-webkit-scrollbar-thumb,
+  .div2::-webkit-scrollbar-thumb,
+  .div3::-webkit-scrollbar-thumb {
+    background-color: #17f0ff;
+    border-radius: 10px;
+  }
+  .div1::-webkit-scrollbar-thumb:hover,
+  .div2::-webkit-scrollbar-thumb:hover,
+  .div3::-webkit-scrollbar-thumb:hover {
+    background-color: #17f0ff;
+    cursor: pointer;
+  }
+  
+  .div1::-webkit-scrollbar-track,
+  .div2::-webkit-scrollbar-track,
+  .div3::-webkit-scrollbar-track {
+    background: #17f0ff;
+  }
+       
+.parent {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 8px;
+}
+  
+.div1 {
+  background: #181818;
+  grid-column-start: 5;
+  height: 100vh;
+  overflow-y: auto;
+  grid-column: span 2 / span 2;
+  grid-row: span 5 / span 5;
+}
+
+.div2 {
+  background: #181818;
+  grid-column-start: 5;
+  height: 100vh;
+  overflow-y: auto;
+  grid-column: span 5 / span 5;
+  grid-row: span 5 / span 5;
+  grid-column-start: 3;
+}
+
+.div3 {
+   background: #181818;
+  grid-column-start: 5;
+  height: 100vh;
+  overflow-y: auto;
+  grid-column: span 3 / span 3;
+  grid-row: span 5 / span 5;
+  grid-column-start: 8;
+}
+.main{
+  display: flex;
+  align-items: stretch;
+  gap: 3em;
+  /* margin: 20px; */
+  flex-direction: column;
+  justify-content: space-around;
+  min-height: 100vh;
+  h1{
+    margin-left: 30px;
+    font-size: 2em;
+    transform: translateY(-20px);
+    color: #0cd8f3c4;
+
+  }
+}
+.opts{
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+  flex-direction: column; 
+  margin-left: 20px;
+  font-size: 1.1em;
+  h3{
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    transform: translate(0px , -70px);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    /* width: 50%; */
+    transition: 0.5s all ease-in-out;
+  }
+}
+.app-abt{
+  margin-left: 30px;
+  transform: translateY(30px);
+  font-size: 0.9em;
+}
+h3::after {
+  content: "";
+  position: absolute;
+  bottom: -4px; /* adjust spacing below text */
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #17f0ff; /* your theme color */
+  transition: width 0.4s ease-in-out;
+  border-radius: 2px;
+}
+
+/* animate underline from left */
+h3:hover::after {
+  cursor: pointer;
+  width: 100%;
+}
+h3:hover{
+  cursor: pointer;
+}
+
+.spinner-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* full screen center */
+  background: #000; /* black bg */
+}
+
+.spinner-container i {
+  font-size: 3rem;
+  color: #17f0ff; /* your theme color */
+  text-shadow: 0 0 10px rgba(23, 240, 255, 0.6);
+}
+.loading{
+  min-height: 100vh;
+ text-align: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+ gap: 10px;
+ h1,i{
+  font-size: 2em;
+}
+}

@@ -1,16 +1,43 @@
-# React + Vite
+# 🌌 NEXERA — Social Media Web App (v1.0.1)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NEXERA is a modern social media web application inspired by platforms like Instagram and X (Twitter).  
+Built with **React.js**, **Node.js**, **Express**, **Firebase**, and **MongoDB**, it brings a sleek and fast social experience to users.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Version
+**v1.0.1 — Base Version**
 
-## React Compiler
+### 🔑 Features
+- 🔐 User Authentication (Clerk)
+- 💬 Real-time Chat System (Firebase)
+- 🖼️ Post Creation, Likes & Comments
+- 🧭 Modern UI built with **ShadCN**, **Material UI**, and **Framer Motion**
+- 🌓 Dark Theme Interface
+- 💾 Secure Data Management with **MongoDB**
+- 🧠 Smooth animations powered by **GSAP & Framer Motion**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧩 Tech Stack
+| Frontend | Backend | Database | Auth | UI/UX | Animation |
+|-----------|----------|-----------|------|--------|------------|
+| React.js | Node.js | MongoDB | Clerk | ShadCN + MUI | Framer Motion + GSAP |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Future Updates
+### **v2.0.1**
+- 🎥 Reels System (Short Video Uploads)
+- 📤 Post Sharing Feature
+
+### **v3.0.3**
+- 📞 Audio & Video Calling
+- 🗣️ Live Chat Enhancements
+
+---
+
+## ⚙️ Installation & Setup
+1️⃣ Clone this repo:
+```bash
+git clone https://github.com/AnasDev17/Nexera-Web-App.git

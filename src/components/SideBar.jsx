@@ -1,3 +1,4 @@
+import { CgLogOut } from "react-icons/cg";
 import { TiHomeOutline } from "react-icons/ti";
 import React from 'react'
 import { IoSearch } from "react-icons/io5";
@@ -19,6 +20,7 @@ function SideBAr() {
         <h3><IoSettingsOutline />Setting</h3>
       </div>
       <div className="app-abt">
+        <h5><CgLogOut />Logout</h5>
         <h2>Devlop By AniT</h2>
         <h2>Version - 1.0.1</h2>
       </div>
